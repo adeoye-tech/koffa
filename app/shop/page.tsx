@@ -1,4 +1,4 @@
-
+export const instant = false;
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import ShopMenu from "@/components/products/ShopMenu";
